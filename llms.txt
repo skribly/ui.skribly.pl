@@ -1,0 +1,78 @@
+# Skribly UI
+
+> Skribly UI is the design system of the Skribly tools: design tokens, plain CSS and accessible React components, in light, dark and high contrast.
+
+Skribly UI is one part of Skribly, an open ecosystem of tools, integrations and apps around AI agents and models, on shared foundations. Skribly is a private, non-commercial project of five co-authors, now open source. This site shows every component of the package live, in light, dark and high contrast, with the code to copy. Most pages are also available in Polish under /pl/.
+
+## Overview
+
+- [Get started](https://ui.skribly.pl/start/): Install Skribly UI, add the stylesheet, then use the React components or the plain CSS classes, in light, dark and high contrast. Polish: https://ui.skribly.pl/pl/start/
+- [Principles](https://ui.skribly.pl/principles/): The six rules every Skribly UI component keeps: one accent, tokens first, no built-in text, keyboard first and calm motion. Polish: https://ui.skribly.pl/pl/principles/
+- [Changelog](https://ui.skribly.pl/changelog/): What changed in each version of Skribly UI: tokens, plain CSS, component groups and this site. Polish: https://ui.skribly.pl/pl/changelog/
+
+## Foundations
+
+- [Design tokens](https://ui.skribly.pl/tokens/): Every colour, size, radius, shadow and duration of Skribly UI, with its CSS variable and its value in each theme. Polish: https://ui.skribly.pl/pl/tokens/
+- [Themes and density](https://ui.skribly.pl/themes/): Light, dark and high contrast themes from one set of tokens, the contrast of every pair, and the compact density of the desktop apps. Polish: https://ui.skribly.pl/pl/themes/
+- [Icons](https://ui.skribly.pl/icons/): The Skribly icon set: every name with search, the mono, brand and duo tones, and how to use it from React, Astro and plain HTML. Polish: https://ui.skribly.pl/pl/icons/
+- [Plain CSS](https://ui.skribly.pl/plain-css/): The .sk-* classes of Skribly UI for pages with no React and no Tailwind, shown live with the markup to copy. Polish: https://ui.skribly.pl/pl/plain-css/
+- [Accessibility](https://ui.skribly.pl/accessibility/): How Skribly UI is built to WCAG 2.2 AA as a target: what each component does, what the tests check and what the app still owns. Polish: https://ui.skribly.pl/pl/accessibility/
+
+## Patterns
+
+- [Messages](https://ui.skribly.pl/patterns/messages/): Success, information, warning and error messages in Skribly UI: which component to pick, when, and how to write the text. Polish: https://ui.skribly.pl/pl/patterns/messages/
+- [Forms and validation](https://ui.skribly.pl/patterns/forms/): Labels, hints, errors, an error summary and form actions in Skribly UI, with validation that screen readers announce. Polish: https://ui.skribly.pl/pl/patterns/forms/
+- [Layout and density](https://ui.skribly.pl/patterns/layout/): Page shells, sidebars, grids and the compact density of Skribly UI, shown live at every width. Polish: https://ui.skribly.pl/pl/patterns/layout/
+- [Images and the lightbox](https://ui.skribly.pl/patterns/images/): How a content image opens large in Skribly: the Lightbox for React, the site kit script that enhances plain images and figure groups, the controls and the alt text. Polish: https://ui.skribly.pl/pl/patterns/images/
+- [Sidebar](https://ui.skribly.pl/patterns/sidebar/): The one sidebar of every Skribly app: a rail of sections and a panel of pages, its states, groups, icons, keyboard and desktop strip. Polish: https://ui.skribly.pl/pl/patterns/sidebar/
+
+## Brand
+
+- [Brand](https://ui.skribly.pl/brand/): The Skribly mark and how each product differs from the others by its glyph and its colour, with logos, patterns and palettes. Polish: https://ui.skribly.pl/pl/brand/
+- [Logos](https://ui.skribly.pl/brand/logos/): Every Skribly product logo in three layouts and three colour versions, as SVG and PNG downloads, with clear space and minimum sizes. Polish: https://ui.skribly.pl/pl/brand/logos/
+- [Brand patterns](https://ui.skribly.pl/brand/patterns/): Six quiet backgrounds drawn from the blocks and dots of the Skribly mark, tinted by the product colour, with code to copy. Polish: https://ui.skribly.pl/pl/brand/patterns/
+- [Brand hero](https://ui.skribly.pl/brand/hero/): The ground of a Skribly home hero: the brand pattern, the sky that follows the theme, the moving agents with a Pause motion button, and patterned bands. Polish: https://ui.skribly.pl/pl/brand/hero/
+- [Product showcase](https://ui.skribly.pl/brand/showcase/): How a Skribly page shows its product: real screenshots in a window or phone, floating badges, stat tiles with sparklines and download buttons. Polish: https://ui.skribly.pl/pl/brand/showcase/
+- [Site design](https://ui.skribly.pl/brand/site-design/): How every Skribly site looks: the notebook direction, one page skeleton, type, colour and writing rules, and what fails review. Polish: https://ui.skribly.pl/pl/brand/site-design/
+- [Press kit](https://ui.skribly.pl/brand/press/): How to describe Skribly and write its names, the logo archive to download, and the rules for using the marks. Polish: https://ui.skribly.pl/pl/brand/press/
+- [Product palettes](https://ui.skribly.pl/brand/palettes/): The colour of every Skribly product in the light, dark and high contrast themes, with its contrast on every surface. Polish: https://ui.skribly.pl/pl/brand/palettes/
+
+## Components
+
+- [All components](https://ui.skribly.pl/components/): every component group with its demos. Polish: https://ui.skribly.pl/pl/components/
+- [Actions](https://ui.skribly.pl/components/actions/): Everything a person presses to do something: buttons and their states, links that look like buttons, copy, close, grouped and toggled actions, keyboard hints and the handles that reorder lists. Built to WCAG 2.2 AA as a target: visible focus, 24px minimum targets, keyboard for every action and states said in words, not colour alone. Polish: https://ui.skribly.pl/pl/components/actions/
+- [Agents](https://ui.skribly.pl/components/agents/): The pieces of a view where several coding agents run side by side: panes with their state, the workspace tree, an overview of every session, the toolbar under a terminal and the steps of a pipeline. A session state always has a word and its own glyph shape, so colour never carries it alone, and every part reflows down to a 320px screen. Built to WCAG 2.2 AA as a target. Polish: https://ui.skribly.pl/pl/components/agents/
+- [Assistant](https://ui.skribly.pl/components/assistant/): The assistant widget, interface only: a button, a dialog and a conversation log. It talks to an adapter that the page passes in, and sends nothing itself. Polish: https://ui.skribly.pl/pl/components/assistant/
+- [Brand](https://ui.skribly.pl/components/brand/): The Skribly marks and the small identity badges around them: the logo, the wordmark, the app lockup, people, agents, git hosts, trackers and sites. Badges use letters on a tint of a colour token, so they read in every theme and never rely on colour. Polish: https://ui.skribly.pl/pl/components/brand/
+- [Charts](https://ui.skribly.pl/components/charts/): Plain SVG charts and figures for reports and dashboards, built to WCAG 2.2 AA as a target. Each chart is a named figure with a written summary; the arrow keys step through the data points and read each one; every value is also in a table behind a disclosure. Series differ by colour and by line pattern, and marks switch to system colours in forced colours. Charts draw at the width of their box, so labels keep their size at any zoom and thin out on narrow screens. Polish: https://ui.skribly.pl/pl/components/charts/
+- [Code](https://ui.skribly.pl/components/code/): The parts of a code workspace: changed files, the commit box with its reasons, the commit graph and refs, the pull request of a branch, the status under an editor, search results across files, and a page preview with its address bar and device sizes. Rows sit in List and TreeView from the data group, so arrow keys, typeahead and selection come from React Aria. Polish: https://ui.skribly.pl/pl/components/code/
+- [Content](https://ui.skribly.pl/components/content/): Text people read: rendered Markdown, a write-and-preview field, code with a copy button, single commands, program output, a still terminal screen and the live preview of a page. Code and output scroll inside their own box, so the page never scrolls sideways. Polish: https://ui.skribly.pl/pl/components/content/
+- [Conversation](https://ui.skribly.pl/components/conversation/): Chats with an agent and comment threads: the message log, bubbles, tool steps, the message box with attachments, and comments with a Markdown form. Every state carries a word and an icon, and failures that block are announced at once. Polish: https://ui.skribly.pl/pl/components/conversation/
+- [Data](https://ui.skribly.pl/components/data/): Tables, lists, trees and timelines for showing records. Each collection has the same loading, empty and error states, and every interactive one runs on React Aria for keyboard, selection and screen reader support. Built to WCAG 2.2 AA as a target. Polish: https://ui.skribly.pl/pl/components/data/
+- [Feedback](https://ui.skribly.pl/components/feedback/): Status, messages and loading. Success, information, warning and error share one system: each has a tone, an icon shape and a word, so colour never carries the meaning alone. Messages that arrive later are read out through polite live regions, and blocking errors through assertive ones. Polish: https://ui.skribly.pl/pl/components/feedback/
+- [Forms](https://ui.skribly.pl/components/forms/): Fields with one look and one message system: a label with a required or optional mark, help text, a status in the ok, info or warn tone, and an error with an icon. Every message is linked to its control, errors set aria-invalid, and a summary links to the fields after a failed submit. Built to WCAG 2.2 AA, from 320px up. Polish: https://ui.skribly.pl/pl/components/forms/
+- [Icons](https://ui.skribly.pl/components/icons/): One icon set for every Skribly app: a 24 px grid, a 1.75 px stroke, round caps and joins, and three tones. Name an icon by its meaning from the registry, never by its glyph. Polish: https://ui.skribly.pl/pl/components/icons/
+- [Inbox](https://ui.skribly.pl/components/inbox/): The notifications of a person across the Skribly apps, newest first, with what waits for them on top. Polish: https://ui.skribly.pl/pl/components/inbox/
+- [Lightbox](https://ui.skribly.pl/components/lightbox/): A picture shown large over the page, with zoom, panning and a way through a group of pictures. Polish: https://ui.skribly.pl/pl/components/lightbox/
+- [Media](https://ui.skribly.pl/components/media/): Files and images: the library grid and its tiles, uploads, a picker dialog, an ordered image field for forms, crop and focal point, and the fields of an image preset. Built to WCAG 2.2 AA as a target: every tile, frame and marker has a keyboard and screen reader path, states are said in words with a glyph, and every layout reflows from 320px. Polish: https://ui.skribly.pl/pl/components/media/
+- [Navigation](https://ui.skribly.pl/components/navigation/): Ways to move between views, pages and filters: tabs, link tabs, segmented choices, tab strips that close, breadcrumbs, pagination, filter chips and the language controls. Built to WCAG 2.2 AA as a target, from 320px wide up. Polish: https://ui.skribly.pl/pl/components/navigation/
+- [Onboarding](https://ui.skribly.pl/components/onboarding/): Help for the first minutes: a guided tour that points at the interface, a first-steps card driven by real data, and checklists with the way to fix each item. Progress is always said in words as well as shown. Polish: https://ui.skribly.pl/pl/components/onboarding/
+- [Ops](https://ui.skribly.pl/components/ops/): Running and tending the tools around the code: containers and compose files, alerts, audit findings with their score, plugins and rules with switches, a catalogue of skills, install and sign-in steps, editor themes and connected accounts. Rows sit in a List from the data group, so arrow keys, typeahead and selection come from React Aria. Polish: https://ui.skribly.pl/pl/components/ops/
+- [Overlays](https://ui.skribly.pl/components/overlays/): Layers over the page: dialogs, confirmations, popovers, menus and tips. Each one traps or returns focus, closes on Escape, keeps a visible border in forced-colors mode and fits a 320px screen, where the modal becomes a bottom sheet. Polish: https://ui.skribly.pl/pl/components/overlays/
+- [Pages](https://ui.skribly.pl/components/pages/): Whole screens for signing in, resetting a password and reporting an error. They reflow from 320px up, keep every message as a tone, an icon and a word, and are built to WCAG 2.2 AA as a target. Polish: https://ui.skribly.pl/pl/components/pages/
+- [Rich text](https://ui.skribly.pl/components/richtext/): A field for formatted text in the apps, on Tiptap: the notes of a release, the description of an issue, the body of a comment. Polish: https://ui.skribly.pl/pl/components/richtext/
+- [Search](https://ui.skribly.pl/components/search/): Finding things: the top-bar search with grouped results and the / key, the command palette, quick open for files, result rows and groups, search options and match highlighting. Built to WCAG 2.2 AA as a target, from 320px wide up. Polish: https://ui.skribly.pl/pl/components/search/
+- [Shell](https://ui.skribly.pl/components/shell/): The frame around every Skribly screen: the web layout with a dark sidebar and a top bar, the desktop layout with a title bar, an activity bar, a status bar and a dock, and split panes. It measures its own width, so it reflows the same in a narrow window, at 400% zoom and in a preview, and its sheets hold focus on small screens. Polish: https://ui.skribly.pl/pl/components/shell/
+- [Surfaces](https://ui.skribly.pl/components/surfaces/): The boxes a screen is built from: cards, stat tiles, the welcome banner, settings sections, the list of things that need attention, dividers and selectable tiles. Each one reflows from 320px up and keeps its edges in Windows high contrast. Polish: https://ui.skribly.pl/pl/components/surfaces/
+- [Theme and accessibility](https://ui.skribly.pl/components/theme/): Light, dark and high contrast themes with the reader settings of the Skribly apps: text size, reduced motion, a strong focus ring and underlined links. Also the small pieces every page needs: a skip link, hidden labels and live announcements. Built to WCAG 2.2 AA as a target. Polish: https://ui.skribly.pl/pl/components/theme/
+- [Tracker](https://ui.skribly.pl/components/tracker/): Issues and the board of Skribly Tracker, and the tasks the Agent pulls from any tracker. Status, priority and type each pair a glyph shape with a word, so nothing rests on colour; lists reflow from 320px; the board moves cards by pointer, keyboard, screen reader and a one-tap menu, and says what happened through live regions. Built to WCAG 2.2 AA as a target. Polish: https://ui.skribly.pl/pl/components/tracker/
+
+## For agents
+
+- [Component index](https://ui.skribly.pl/mcp/index.json): every exported component as JSON, with its group, page, props, usage snippets and accessibility notes.
+
+## Optional
+
+- [skribly.pl](https://skribly.pl/llms.txt): the index of the whole Skribly ecosystem for language models.
+- [docs.skribly.pl](https://docs.skribly.pl/llms.txt): the documentation of the Skribly products for language models.
+- [Licences](https://ui.skribly.pl/licenses/): the open source software and fonts this site ships, each with its licence. Polish: https://ui.skribly.pl/pl/licencje/
